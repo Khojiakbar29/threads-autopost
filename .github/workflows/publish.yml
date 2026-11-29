@@ -27,7 +27,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
         run: python publish.py
       - name: Publish Instagram
-        if: always()
+        if: false  # Instagram paused by owner 2026-11-29; restore to always() to resume
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
